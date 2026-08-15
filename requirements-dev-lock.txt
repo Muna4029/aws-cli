@@ -180,8 +180,8 @@ pyinstaller==6.15.0 \
     --hash=sha256:f43c035621742cf2d19b84308c60e4e44e72c94786d176b8f6adcde351b5bd98
     # via -r requirements-build.txt
 pyinstaller-hooks-contrib==2025.8 \
-    --hash=sha256:9cfa6250e8cf3f8db8d209f123af68980556352f6833833ec0020f6c8eb4f7b1 \
-    --hash=sha256:304be39df2c40d2f7d8d483e4f70dd30462d8c75d47cee7bf859d3d17190d6cf
+    --hash=sha256:3402ad41dfe9b5110af134422e37fc5d421ba342c6cb980bd67cb30b7415641c \
+    --hash=sha256:8d0b8cfa0cb689a619294ae200497374234bd4e3994b3ace2a4442274c899064
     # via pyinstaller
 pyproject-api==1.8.0 \
     --hash=sha256:3d7d347a047afe796fd5d1885b1e391ba29be7169bd2f102fcd378f04273d228 \
